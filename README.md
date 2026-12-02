@@ -1,4 +1,5 @@
 # ADG-Manager
+<img width="1899" height="969" alt="image" src="https://github.com/user-attachments/assets/8e711a95-c3e5-40fb-bcdb-0b7d1030b389" />
 
 # Build AdGuard Manager locally
 
