@@ -1,3 +1,5 @@
+# ADG-Manager
+
 # Build AdGuard Manager locally
 
 This guide builds and runs AdGuard Manager from a local checkout.
