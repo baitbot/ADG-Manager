@@ -1,0 +1,34 @@
+{
+  "name": "adg-manager",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "bun@1.4.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run dev.ts",
+    "build": "tsc -b && vite build",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage --coverage-reporter=lcov --coverage-dir=coverage",
+    "check": "biome check --formatter-enabled=false --assist-enabled=false .",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "preview": "vite preview",
+    "start": "bun run server.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.10.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "latest",
+    "happy-dom": "^20.14.5",
+    "typescript": "~5.7.2",
+    "vite": "^8.3.3"
+  }
+}

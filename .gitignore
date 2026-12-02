@@ -1,0 +1,9 @@
+node_modules/
+dist/
+/coverage/
+.env*
+!.env.example
+/config.yml
+/config.yml.tmp
+/query-logs.sqlite*
+/manager-sessions.sqlite*

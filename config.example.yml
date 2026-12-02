@@ -1,0 +1,4 @@
+# Copy this file to config.yml for local server configuration.
+# Keep config.yml untracked; it may contain private server details.
+schema_version: 1
+servers: []
